@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>aegix — Local-First Multi-AI Security Orchestrator</title>
+  <style>
+    :root {
+      --bg: #090c12;
+      --card: #111722;
+      --border: #232d40;
+      --text: #eef2f7;
+      --muted: #9aa7bd;
+      --accent: #38bdf8;
+      --accent-dark: #0ea5e9;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 48px 20px; }
+    header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 56px; }
+    .brand { font-weight: 800; font-size: 1.25rem; letter-spacing: 0.08em; }
+    .badge {
+      font-size: 0.78rem;
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      color: var(--accent);
+      background: rgba(56, 189, 248, 0.08);
+    }
+    h1 { font-size: clamp(2rem, 4vw, 3rem); line-height: 1.15; margin: 0 0 16px; }
+    .sub { color: var(--muted); font-size: 1.1rem; max-width: 680px; margin-bottom: 28px; }
+    .cta {
+      display: inline-block;
+      background: var(--accent-dark);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 12px 22px;
+      border-radius: 8px;
+      margin-right: 12px;
+    }
+    .cta-ghost {
+      display: inline-block;
+      color: var(--text);
+      text-decoration: none;
+      border: 1px solid var(--border);
+      padding: 12px 20px;
+      border-radius: 8px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 18px;
+      margin-top: 48px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 22px;
+    }
+    .card h3 { margin: 0 0 8px; font-size: 1.05rem; }
+    .price { font-size: 1.6rem; font-weight: 800; margin: 8px 0 12px; }
+    .card ul { margin: 0; padding-left: 18px; color: var(--muted); font-size: 0.94rem; }
+    .card li { margin-bottom: 6px; }
+    section { margin-top: 64px; }
+    h2 { font-size: 1.5rem; margin-bottom: 12px; }
+    footer {
+      margin-top: 72px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">AEGIX</div>
+      <span class="badge">Windows Desktop · Local-First · BYOK</span>
+    </header>
+
+    <main>
+      <h1>Multi-AI Security Auditing,<br />Right on Your Desktop.</h1>
+      <p class="sub">
+        aegix orchestrates multiple AI models (Gemini, OpenAI, Anthropic, Groq, OpenRouter, Ollama) in a visible debate room — Scout, Red Team, Blue Team, and Judge — to find reproducible vulnerabilities and verify surgical patches locally.
+      </p>
+      <a class="cta" href="#pricing">View Plans</a>
+      <a class="cta-ghost" href="#features">How It Works</a>
+
+      <section id="features">
+        <h2>Built for Evidence-First Security</h2>
+        <div class="grid">
+          <div class="card">
+            <h3>Visible Multi-AI Debate</h3>
+            <p class="sub" style="font-size:0.95rem;margin:0;">Watch Scout, Red Team, Blue Team, and Judge collaborate in real time with Pause, Resume, Stop, and live human intervention.</p>
+          </div>
+          <div class="card">
+            <h3>Bring Your Own Key (BYOK)</h3>
+            <p class="sub" style="font-size:0.95rem;margin:0;">Connect your own API keys stored securely with OS-level encryption. Zero vendor lock-in and no middleman markup.</p>
+          </div>
+          <div class="card">
+            <h3>Isolated Patch Verification</h3>
+            <p class="sub" style="font-size:0.95rem;margin:0;">Every proposed fix is tested in an isolated temporary copy before you ever apply it to your workspace.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="pricing">
+        <h2>Plans</h2>
+        <div class="grid">
+          <div class="card">
+            <h3>Free</h3>
+            <div class="price">$0</div>
+            <ul>
+              <li>Up to 2 active AI agents</li>
+              <li>8 debate turns per session</li>
+              <li>Local workspace &amp; localhost scope guard</li>
+              <li>Markdown report export (watermarked)</li>
+            </ul>
+          </div>
+          <div class="card" style="border-color: var(--accent);">
+            <h3>Pro</h3>
+            <div class="price">Pro License</div>
+            <ul>
+              <li>Up to 5 active AI agents</li>
+              <li>50 debate turns per session</li>
+              <li>Isolated patch verification &amp; apply</li>
+              <li>Clean reports &amp; priority updates</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Team</h3>
+            <div class="price">Team License</div>
+            <ul>
+              <li>Up to 10 active AI agents</li>
+              <li>100 debate turns per session</li>
+              <li>Headless CI/CD support</li>
+              <li>All Pro capabilities included</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div>© 2026 aegix · Independent Software Project</div>
+      <div>Support: <a href="mailto:support@aegix-security.com">support@aegix-security.com</a></div>
+    </footer>
+  </div>
+</body>
+</html>
